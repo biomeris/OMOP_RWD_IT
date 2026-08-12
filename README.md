@@ -58,6 +58,14 @@ Il file **RunAresIndexer.R** contiene il codice necessario per eseguire AresInde
 
 Al termine dell'esecuzione, all'interno della cartella **output_Ares** troverete i risultati dell'esecuzione. All'interno della cartella, sarà presente un file zip dal nome **Results_Ares_*databaseId*.zip**, che dovrà essere condiviso con il centro coordinatore. All'interno di questo file si trovano i risultati dell'esecuzione della DQD e di Achilles in un formato compatibile con [Ares](https://github.com/OHDSI/Ares).
 
+#### Custom Stratification Analyses 🆕
+Il file **RunCustomAnalyses.R** contiene il codice necessario per eseguire le analisi sviluppate specificamente per produrre le stratificazioni concordate per il paper. Poiché tali risultati non erano ottenibili mediante i pacchetti analitici standard disponibili, è stata realizzata un'implementazione dedicata. Per garantire la corretta esecuzione, si prega di non apportare modifiche allo script.
+
+Al termine dell'esecuzione, i risultati e i log saranno disponibili nella cartella **results_custom_analyses**. All'interno della stessa sarà generato il file **Results_Custom_Analyses_*databaseId*.zip**, che dovrà essere trasmesso al centro coordinatore. 
+
+> [!NOTE]
+> Qualora siano già stati eseguiti tutti gli altri passaggi previsti dal workflow distribuito per lo studio, sarà necessario eseguire esclusivamente questo script per generare i risultati aggiuntivi richiesti per il paper.
+
 #### ATLAS
 All'interno della cartella **ATLAS** si trova il file **Test-characterization.json**. Questo file dovrà essere importato in ATLAS per verificarne le funzionalità.
 
@@ -84,6 +92,7 @@ Al termine delle analisi, se tutto avrà funzionato correttamente, ogni centro a
 * Results_Ares_*databaseId*.zip
 * Results_Inspection_*databaseId*.zip
 * Results_Catalogue_*databaseId*.zip
+* Results_Custom_Analyses_*databaseId*.zip
 * Results_ATLAS_*databaseId*.zip
 
 I file elencati, dovranno essere condivisi con il centro coordinatore secondo le modalità comunicate.

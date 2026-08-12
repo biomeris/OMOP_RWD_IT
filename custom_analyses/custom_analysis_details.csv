@@ -1,0 +1,13 @@
+analysis_id,analysis_name,stratum_1_name,stratum_2_name,stratum_3_name,stratum_4_name,stratum_5_name,category
+101,"Number of condition occurrence records, by condition_concept_id, gender_concept_id",condition_concept_id,gender_concept_id,,,,Condition Occurrence
+102,"Number of condition occurrence records, by condition_concept_id, age",condition_concept_id,age,,,,Condition Occurrence
+103,"Number of condition occurrence records, by condition_concept_id, calendar year",condition_concept_id,calendar year,,,,Condition Occurrence
+104,"Number of condition occurrence records, by condition_concept_id, visit_concept_id",condition_concept_id,visit_concept_id,,,,Condition Occurrence
+201,"Number of measurement records, by measurement_concept_id, gender_concept_id",measurement_concept_id,gender_concept_id,,,,Measurement
+202,"Number of measurement records, by measurement_concept_id, age",measurement_concept_id,age,,,,Measurement
+203,"Number of measurement records, by measurement_concept_id, calendar year",measurement_concept_id,calendar year,,,,Measurement
+204,"Number of measurement records, by measurement_concept_id, visit_concept_id",measurement_concept_id,visit_concept_id,,,,Measurement
+301,"Number of drug_exposure records, by drug_concept_id, gender_concept_id",drug_concept_id,gender_concept_id,,,,Drug Exposure
+302,"Number of drug_exposure records, by drug_concept_id, age",drug_concept_id,age,,,,Drug Exposure
+303,"Number of drug_exposure records, by drug_concept_id, calendar year",drug_concept_id,calendar year,,,,Drug Exposure
+304,"Number of drug_exposure records, by drug_concept_id, visit_concept_id",drug_concept_id,visit_concept_id,,,,Drug Exposure
