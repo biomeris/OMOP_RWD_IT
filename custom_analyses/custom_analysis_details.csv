@@ -1,13 +1,25 @@
-analysis_id,analysis_name,stratum_1_name,stratum_2_name,stratum_3_name,stratum_4_name,stratum_5_name,category
-101,"Number of condition occurrence records, by condition_concept_id, gender_concept_id",condition_concept_id,gender_concept_id,,,,Condition Occurrence
-102,"Number of condition occurrence records, by condition_concept_id, age",condition_concept_id,age,,,,Condition Occurrence
-103,"Number of condition occurrence records, by condition_concept_id, calendar year",condition_concept_id,calendar year,,,,Condition Occurrence
-104,"Number of condition occurrence records, by condition_concept_id, visit_concept_id",condition_concept_id,visit_concept_id,,,,Condition Occurrence
-201,"Number of measurement records, by measurement_concept_id, gender_concept_id",measurement_concept_id,gender_concept_id,,,,Measurement
-202,"Number of measurement records, by measurement_concept_id, age",measurement_concept_id,age,,,,Measurement
-203,"Number of measurement records, by measurement_concept_id, calendar year",measurement_concept_id,calendar year,,,,Measurement
-204,"Number of measurement records, by measurement_concept_id, visit_concept_id",measurement_concept_id,visit_concept_id,,,,Measurement
-301,"Number of drug_exposure records, by drug_concept_id, gender_concept_id",drug_concept_id,gender_concept_id,,,,Drug Exposure
-302,"Number of drug_exposure records, by drug_concept_id, age",drug_concept_id,age,,,,Drug Exposure
-303,"Number of drug_exposure records, by drug_concept_id, calendar year",drug_concept_id,calendar year,,,,Drug Exposure
-304,"Number of drug_exposure records, by drug_concept_id, visit_concept_id",drug_concept_id,visit_concept_id,,,,Drug Exposure
+analysis_id,analysis_name,stratum_1_name,stratum_2_name,category,count_type
+401,"Number of condition occurrence records, by ICD-9-CM chapter and gender",icd9_chapter_id,gender_concept_id,Condition,records
+402,"Number of persons with at least one condition occurrence record, by ICD-9-CM chapter and gender",icd9_chapter_id,gender_concept_id,Condition,persons
+403,"Number of condition occurrence records, by ICD-9-CM chapter and 10-year age band at the event",icd9_chapter_id,age_band,Condition,records
+404,"Number of persons with at least one condition occurrence record, by ICD-9-CM chapter and 10-year age band at the event",icd9_chapter_id,age_band,Condition,persons
+405,"Number of condition occurrence records, by ICD-9-CM chapter and calendar year",icd9_chapter_id,calendar_year,Condition,records
+406,"Number of persons with at least one condition occurrence record, by ICD-9-CM chapter and calendar year",icd9_chapter_id,calendar_year,Condition,persons
+407,"Number of condition occurrence records, by ICD-9-CM chapter and visit type",icd9_chapter_id,visit_concept_id,Condition,records
+408,"Number of persons with at least one condition occurrence record, by ICD-9-CM chapter and visit type",icd9_chapter_id,visit_concept_id,Condition,persons
+501,"Number of measurement records, by LOINC macro-category and gender",loinc_macro_concept_id,gender_concept_id,Measurement,records
+502,"Number of persons with at least one measurement record, by LOINC macro-category and gender",loinc_macro_concept_id,gender_concept_id,Measurement,persons
+503,"Number of measurement records, by LOINC macro-category and 10-year age band at the event",loinc_macro_concept_id,age_band,Measurement,records
+504,"Number of persons with at least one measurement record, by LOINC macro-category and 10-year age band at the event",loinc_macro_concept_id,age_band,Measurement,persons
+505,"Number of measurement records, by LOINC macro-category and calendar year",loinc_macro_concept_id,calendar_year,Measurement,records
+506,"Number of persons with at least one measurement record, by LOINC macro-category and calendar year",loinc_macro_concept_id,calendar_year,Measurement,persons
+507,"Number of measurement records, by LOINC macro-category and visit type",loinc_macro_concept_id,visit_concept_id,Measurement,records
+508,"Number of persons with at least one measurement record, by LOINC macro-category and visit type",loinc_macro_concept_id,visit_concept_id,Measurement,persons
+601,"Number of drug exposure records, by ATC 2nd level and gender",atc2_code,gender_concept_id,Drug,records
+602,"Number of persons with at least one drug exposure record, by ATC 2nd level and gender",atc2_code,gender_concept_id,Drug,persons
+603,"Number of drug exposure records, by ATC 2nd level and 10-year age band at the event",atc2_code,age_band,Drug,records
+604,"Number of persons with at least one drug exposure record, by ATC 2nd level and 10-year age band at the event",atc2_code,age_band,Drug,persons
+605,"Number of drug exposure records, by ATC 2nd level and calendar year",atc2_code,calendar_year,Drug,records
+606,"Number of persons with at least one drug exposure record, by ATC 2nd level and calendar year",atc2_code,calendar_year,Drug,persons
+607,"Number of drug exposure records, by ATC 2nd level and visit type",atc2_code,visit_concept_id,Drug,records
+608,"Number of persons with at least one drug exposure record, by ATC 2nd level and visit type",atc2_code,visit_concept_id,Drug,persons

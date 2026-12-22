@@ -95,7 +95,9 @@ ParallelLogger::logInfo(sprintf("[Total Runtime] %f %s", totalDelta, attr(totalD
 DatabaseConnector::disconnect(connection = connection)
 
 ## merge dbs
-results_output <- dplyr::bind_rows(results) %>%
+results_output <- results %>%
+  lapply(function(df) dplyr::mutate(df, dplyr::across(dplyr::starts_with("STRATUM"), as.character))) %>%
+  dplyr::bind_rows() %>%
   dplyr::filter(COUNT_VALUE >= minCellCount)
 
 ## write results to csv
